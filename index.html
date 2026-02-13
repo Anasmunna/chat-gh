@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Chat Login</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="login-body">
+  <main class="login-container">
+    <section class="login-card">
+      <h1>Private Chat</h1>
+      <p class="subtle-text">Sign in to continue</p>
+
+      <form id="loginForm" class="login-form" autocomplete="off">
+        <label for="userId">User ID</label>
+        <input id="userId" name="userId" type="text" placeholder="rafee@12 or irfane@12" required />
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" placeholder="Enter password" required />
+
+        <button type="submit">Login</button>
+        <p id="loginError" class="error-text" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <script src="/script.js"></script>
+</body>
+</html>

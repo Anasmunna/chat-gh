@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Private Chat</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body class="chat-body">
+  <main class="chat-wrapper">
+    <header class="chat-header">
+      <div class="profile-block">
+        <label for="profileUpload" class="avatar-button" title="Change profile picture">
+          <img id="profileImage" class="avatar" src="" alt="Profile" />
+        </label>
+        <input id="profileUpload" type="file" accept="image/*" hidden />
+
+        <div>
+          <h2 id="profileName" class="profile-name"></h2>
+          <div class="status-line">
+            <span id="statusDot" class="status-dot offline"></span>
+            <span id="statusText">Offline</span>
+          </div>
+        </div>
+      </div>
+      <button id="logoutBtn" class="secondary-btn" type="button">Logout</button>
+    </header>
+
+    <section id="chatMessages" class="chat-messages" aria-live="polite"></section>
+
+    <form id="messageForm" class="chat-input-row">
+      <input
+        id="messageInput"
+        type="text"
+        placeholder="Type a message..."
+        maxlength="1000"
+        autocomplete="off"
+        required
+      />
+      <button type="submit">Send</button>
+    </form>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>
